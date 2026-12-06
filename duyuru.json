@@ -1,0 +1,32 @@
+{
+  "duyurular": [
+    {
+      "id": "widget-2026-12",
+      "platform": "ios",
+      "baslik": "Ana ekran widget'ı",
+      "gorsel": "https://aminoasit.github.io/kuran-uygulamasi/duyuru/widget.png",
+      "gorselOran": 0.9585,
+      "metin": "Namaz vakitleri, sonraki vakte kalan süre, saatin esması, günün hadisi ve duası ana ekranınızda. Bir vakte dokununca o namazın rekâtları açılır; Yenile ile başka bir dua ve hadis gelir.",
+      "adimlar": [
+        "Ana ekranda boş bir yere basılı tutun.",
+        "Sol üstteki Düzenle'ye, sonra Widget Ekle'ye dokunun.",
+        "Kur'an-ı Kerim'i arayın, en büyük boyutu seçip Widget Ekle'ye dokunun."
+      ],
+      "dugme": "Anladım"
+    },
+    {
+      "id": "test-android",
+      "platform": "android",
+      "baslik": "Ana ekran widget'ı",
+      "gorsel": "https://aminoasit.github.io/kuran-uygulamasi/duyuru/widget.png",
+      "gorselOran": 0.9585,
+      "metin": "Namaz vakitleri, sonraki vakte kalan süre, saatin esması, günün hadisi ve duası ana ekranınızda. Bir vakte dokununca o namazın rekâtları açılır; Yenile ile başka bir dua ve hadis gelir.",
+      "adimlar": [
+        "Ana ekranda boş bir yere basılı tutun.",
+        "Sol üstteki Düzenle'ye, sonra Widget Ekle'ye dokunun.",
+        "Kur'an-ı Kerim'i arayın, en büyük boyutu seçip Widget Ekle'ye dokunun."
+      ],
+      "dugme": "Anladım"
+    }
+  ]
+}
