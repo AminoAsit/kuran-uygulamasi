@@ -1,6 +1,17 @@
 {
   "duyurular": [
     {
+      "id": "imsakiye-2027",
+      "platform": "ios",
+      "baslik": "Şimdi App Store'da: İmsakiye 2027",
+      "gorsel": "https://aminoasit.github.io/kuran-uygulamasi/duyuru/imsakiye-2027.png",
+      "gorselOran": 1.6667,
+      "metin": "2027 Ramazan'ına hazır olun: 81 il ve 973 ilçe için imsak, iftar ve namaz vakitleri.",
+      "dugme": "App Store'dan İndir",
+      "link": "https://apps.apple.com/tr/app/i-msakiye-2027-ramazan-namaz/id6847795938",
+      "bitis": "2027-03-09"
+    },
+    {
       "id": "widget-2026-12",
       "platform": "ios",
       "baslik": "Ana ekran widget'ı",
